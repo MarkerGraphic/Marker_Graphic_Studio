@@ -22,6 +22,7 @@ body {
     color: white;
 }
 
+
 a {
     color: white;
     text-decoration: none;
@@ -207,7 +208,7 @@ h3 {
 }
 
 .arrowUp {
-    width: 100vh;
+    /* width: 100vh; */
     display: flex;
     justify-content: center;
     margin: 10vh;
@@ -233,13 +234,31 @@ section {
     margin: 0;
 }
 
+
+
+#instagram-grid {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: clamp(32px, 6vw, 80px) 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#instagram-grid .elfsight-app-ca843fa5-3946-4f41-a7ae-99ef2a65d9d7 {
+    width: 100% !important;
+    max-width: 1200px;
+    margin-inline: auto;
+    box-sizing: border-box;
+}
+
+
 #aboutSection img {
     max-width: 400px;
 }
 
 main section img {
     width: 100vw;
-    opacity: 60%;
+    opacity: 90%;
     transition: .1s ease-out;
     cursor: pointer;
 }
@@ -297,3 +316,4 @@ button:hover svg {
 button:active {
     transform: scale(0.95);
 }
+
